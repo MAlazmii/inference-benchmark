@@ -1,0 +1,8 @@
+.venv/
+.local/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+runs/

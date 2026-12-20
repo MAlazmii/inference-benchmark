@@ -1,0 +1,45 @@
+{
+  "dataset": "sklearn.datasets.load_digits",
+  "train_images": 1437,
+  "test_images": 360,
+  "seed": 42,
+  "epochs": 32,
+  "parameters": 38282,
+  "weights_sha256": "303af560dd491fcda643e0b3957e1cd88b4becbc2bd6cc2de3c734c8e10b2257",
+  "available": {
+    "cpu": true,
+    "cuda": false,
+    "mps": false
+  },
+  "devices": [
+    "cpu"
+  ],
+  "cuda_device": null,
+  "cuda_runtime": null,
+  "mps_built": true,
+  "os": "Darwin",
+  "architecture": "arm64",
+  "python": "3.11.7",
+  "torch": "2.11.0",
+  "numpy": "1.26.4",
+  "scikit_learn": "1.8.0",
+  "psutil": "7.2.2",
+  "pytorch_intraop_threads": 1,
+  "rounds": 3,
+  "warmup_per_round": 15,
+  "samples_per_round": 50,
+  "precisions": [
+    "fp32",
+    "fp16"
+  ],
+  "batches": [
+    1,
+    8,
+    32,
+    128
+  ],
+  "scopes": [
+    "resident",
+    "roundtrip"
+  ]
+}
