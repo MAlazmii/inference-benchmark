@@ -69,9 +69,9 @@ def network():
     )
 
 
-def train(data, seed, epochs):
+def train(data, seed, epochs, *, factory=network):
     torch.manual_seed(seed)
-    model = network()
+    model = factory()
     optimizer = torch.optim.AdamW(model.parameters(), lr=0.003)
     schedule = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, epochs)
     x, y = data
