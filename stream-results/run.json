@@ -1,0 +1,46 @@
+{
+  "os": "Darwin",
+  "os_release": "25.6.0",
+  "architecture": "arm64",
+  "python": "3.11.7",
+  "numpy": "1.26.4",
+  "sklearn": "1.8.0",
+  "torch": "2.11.0",
+  "device": "cpu",
+  "dtype": "fp32",
+  "intraop_threads": 1,
+  "interop_threads": 1,
+  "dataset": "sklearn.datasets.load_digits",
+  "train_images": 1437,
+  "test_images": 360,
+  "models": {
+    "original": {
+      "parameters": 38282,
+      "weights_sha256": "303af560dd491fcda643e0b3957e1cd88b4becbc2bd6cc2de3c734c8e10b2257"
+    },
+    "wide": {
+      "parameters": 151306,
+      "weights_sha256": "76e01e75e7de3a50f2b133ea3b0ae78d9135bc3637e08b0605ee2a799137b5d4"
+    }
+  },
+  "seed": 42,
+  "epochs": 32,
+  "rounds": 3,
+  "warmup_per_round": 15,
+  "min_repeats_per_round": 50,
+  "batches": [
+    1,
+    8,
+    32,
+    128
+  ],
+  "input_policies": [
+    "fixed",
+    "cycling"
+  ],
+  "simulated_arrivals_per_s": [
+    2000,
+    10000
+  ],
+  "simulated_requests": 8192
+}

@@ -25,4 +25,4 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip check
       - name: Check training, inference and archived measurements
-        run: python -m unittest -v test_benchmark
+        run: python -m unittest -v test_benchmark test_stream

@@ -6,6 +6,8 @@ How much throughput can batching buy, and when does half precision help? This ex
 
 ![CPU inference throughput and median to 95th percentile batch latency for FP32 and FP16](results/roundtrip.svg)
 
+**Follow-up experiment** · [How waiting for requests changes the batch choice](STREAM.md) compares two CNNs on changing inputs and models the response time of a single worker.
+
 ## CPU results
 
 These measurements cover a request from a prepared FP32 input tensor in host memory to FP32 output scores in host memory. Each row summarises 150 completed requests on macOS arm64 with one PyTorch intra-op thread.
